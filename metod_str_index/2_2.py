@@ -1,0 +1,8 @@
+text = input("Введите текст: ")
+print(len(text))
+print(3 * text)
+print(text[0])
+print(text[:3])
+print(text[-3:])
+print(text[::-1])
+print(text[1:][:-1])
