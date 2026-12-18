@@ -1,0 +1,7 @@
+a = int(input("Введите a: "))
+b = int(input("Введите b:"))
+sumcub = pow(a, 3) + pow(b, 3)
+cubsum = pow((a + b), 3)
+print(f"Для чисел {a} и {b}: ")
+print(f"  Сумма кубов: {a}**3 + {b}**3 = {sumcub}")
+print(f"  Куб суммы: ({a} + {b})**3 = {cubsum}")
