@@ -1,0 +1,10 @@
+text = input()
+lstext = text.split()
+cnt1 = lstext.count("a")
+cnt2 = lstext.count("an")
+cnt3 = lstext.count("the")
+cnt4 = lstext.count("A")
+cnt5 = lstext.count("An")
+cnt6 = lstext.count("The")
+total = cnt1 + cnt2 + cnt3 + cnt4 + cnt5 + cnt6
+print("Общее количество артиклей: ", total)
